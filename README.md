@@ -1883,7 +1883,7 @@
 | [**IBM**](https://syncareer.com/company/a100043-ibm?utm_source=github&utm_campaign=ai-jobs) | [GenAI Architect - Application Architect](https://syncareer.com/job/7c89f74f56d670e7c04c69d1dfcb3993?utm_source=github&utm_campaign=ai-jobs&utm_content=apply) | Columbus, Ohio | USD 117k - USD 219k | 🔴 | 90d |
 | [**Capital One**](https://syncareer.com/company/a100141-capital-one?utm_source=github&utm_campaign=ai-jobs) | [Full-Stack Engineer 4 (Python, Java, AWS, CI/CD, GenAI) (Enterprise Platforms Technology)](https://syncareer.com/job/330547ba9052a3e93404966056573985?utm_source=github&utm_campaign=ai-jobs&utm_content=apply) | McLean, Virginia | USD 197k - USD 225k | 🔴 | 90d |
 | [**Fidelity Investments**](https://syncareer.com/company/b100027-fidelity-investments?utm_source=github&utm_campaign=ai-jobs) | [Vice President, GenAI Technology](https://syncareer.com/job/66e10bab0456b3d8f0ee846f085b3693?utm_source=github&utm_campaign=ai-jobs&utm_content=apply) | Boston, Massachusetts | USD 140k - USD 285k | 🔴 | 90d |
-| [**Intuit**](https://syncareer.com/company/a100097-intuit?utm_source=github&utm_campaign=ai-jobs) | [Manager 3, AI Science (MLOps, AI, Data Science)](https://syncareer.com/job/6c024f422b0a6b5b3f48db9baf0e7fa1?utm_source=github&utm_campaign=ai-jobs&utm_content=apply) | Mountain View, California | USD 264k - USD 358k | 🟢 | 90d |
+
 
 <!-- AUTO:RECENT_END -->
 
